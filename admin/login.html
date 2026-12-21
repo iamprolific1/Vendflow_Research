@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin sign in — VendFlow Research</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="admin-body">
+  <header class="site-header"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">v</span><span>VendFlow <span class="brand-light">Research</span></span></a><span class="byline">Administrator access</span></header>
+  <main class="app-shell"><section class="panel" style="max-width:480px">
+    <p class="eyebrow">Protected area</p><h1 class="question-title">Sign in</h1><p class="hint">Use your provisioned administrator account.</p>
+    <form id="login-form">
+      <label class="field-label" for="email">Email</label><input class="text-input" type="email" id="email" autocomplete="username" required>
+      <label class="field-label" for="password">Password</label><input class="text-input" type="password" id="password" autocomplete="current-password" required>
+      <p id="message" class="error" role="alert" hidden></p>
+      <div class="actions"><a class="button text" href="../">← Public site</a><button class="button" type="submit">Sign in</button></div>
+    </form>
+  </section></main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../assets/js/config.js"></script>
+  <script src="assets/js/admin-auth.js"></script>
+</body>
+</html>
